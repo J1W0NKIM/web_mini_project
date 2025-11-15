@@ -1,0 +1,37 @@
+### Editor
+.vscode/
+
+### Node / frontend
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+yarn-error.log
+package-lock.json
+npm-debug.log
+
+### Kotlin / Spring Boot
+/target/
+/build/
+*.iml
+*.idea/
+.gradle/
+gradle-app.setting
+/.mvn/wrapper/maven-wrapper.jar
+/.mvn/wrapper/maven-wrapper.properties
+!gradle/wrapper/gradle-wrapper.jar
+!/gradle/wrapper/gradle-wrapper.properties
+*.log
+
+### Firebase
+firebase-debug.log
+.firebaserc
+firebase.json
+
+### OS
+*.DS_Store
+Thumbs.db
